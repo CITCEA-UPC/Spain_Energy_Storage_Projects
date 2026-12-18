@@ -29,4 +29,20 @@ Some information is still missing and denoted with ``N/D``.
 
 ## Cite this
 
-If used on your project, please provide the authors' names and a reference to this repository [github.com/CITCEA-UPC/Spain_Energy_Storage_Projects](https://github.com/CITCEA-UPC/Spain_Energy_Storage_Projects) as well as to the European Energy Storage Inventory Maps tool from the EC [ses.jrc.ec.europa.eu/storage-inventory-maps](https://ses.jrc.ec.europa.eu/storage-inventory-maps)
+If used on your project, please provide a reference to this dataset as well as to the European Energy Storage Inventory Maps tool from the EC [ses.jrc.ec.europa.eu/storage-inventory-maps](https://ses.jrc.ec.europa.eu/storage-inventory-maps)
+
+Use this citation format for such purpose:
+
+Costa Dilme, Sergi; Prieto Araujo, Eduardo; Gomis-Bellmunt, Oriol, 2026, "Energy Storage Systems in Spain", https://doi.org/10.34810/DATA4103, CORA.Repositori de Dades de Recerca
+
+```
+@data{DATA4103_2026,
+author = {Costa Dilme, Sergi and Prieto Araujo, Eduardo and Gomis-Bellmunt, Oriol},
+publisher = {CORA.Repositori de Dades de Recerca},
+title = {{Energy Storage Systems in Spain}},
+year = {2026},
+doi = {10.34810/DATA4103},
+url = {https://doi.org/10.34810/DATA4103}
+}
+```
+
