@@ -20,6 +20,10 @@ Columns of the file:
 
 Some information is still missing and denoted with ``N/D``.
 
+## Authorship
+
+* **Costa Dilmé, Sergi** (CITCEA-UPC): Main contributor
+
 ## Cite this
 
-If used on your project, please proivde a reference to this repository [github.com/CITCEA-UPC/Spain_Energy_Storage_Projects](https://github.com/CITCEA-UPC/Spain_Energy_Storage_Projects) as well as to the European Energy Storage Inventory Maps tool from the EC [ses.jrc.ec.europa.eu/storage-inventory-maps](https://ses.jrc.ec.europa.eu/storage-inventory-maps)
+If used on your project, please provide the authors' names and a reference to this repository [github.com/CITCEA-UPC/Spain_Energy_Storage_Projects](https://github.com/CITCEA-UPC/Spain_Energy_Storage_Projects) as well as to the European Energy Storage Inventory Maps tool from the EC [ses.jrc.ec.europa.eu/storage-inventory-maps](https://ses.jrc.ec.europa.eu/storage-inventory-maps)
