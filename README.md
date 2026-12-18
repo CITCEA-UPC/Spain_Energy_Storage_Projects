@@ -2,6 +2,9 @@
 
 # Energy Storage Systems in Spain
 
+<img width="700" height="456" alt="image" src="https://github.com/user-attachments/assets/abdf2a95-2c28-4494-9baf-638eae731d0e" />
+
+
 This repository provides a list of energy storage systems (ESS) currently providing services in Spain in 2026 in the form of a comma separated values (.csv) file.
 
 The European Comission (EC) provides a map tool to visualize the ESS projects developed in Europe in [ses.jrc.ec.europa.eu/storage-inventory-maps](https://ses.jrc.ec.europa.eu/storage-inventory-maps). However, some useful information is missing such as references, ownership and technology used. Also some locations, names and information was either wrong or partially accurate. The aim of this repository is to provide this missing data and fix the inaccuracies I found during my research.
