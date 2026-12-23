@@ -31,7 +31,7 @@ Some information is still missing and denoted with ``N/D``.
 
 If used on your project, please provide a reference to this dataset as well as to the European Energy Storage Inventory Maps tool from the EC [ses.jrc.ec.europa.eu/storage-inventory-maps](https://ses.jrc.ec.europa.eu/storage-inventory-maps)
 
-Use this citation format for such purpose:
+Use this citation format for such purpose (in review process, not yet available):
 
 Costa Dilme, Sergi; Prieto Araujo, Eduardo; Gomis-Bellmunt, Oriol, 2026, "Energy Storage Systems in Spain", https://doi.org/10.34810/DATA4103, CORA.Repositori de Dades de Recerca
 
